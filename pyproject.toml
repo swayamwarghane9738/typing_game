@@ -1,0 +1,19 @@
+[project]
+name = "typingracer"
+version = "0.1.0"
+description = "Typing Racer packaged for web via pygbag"
+
+[tool.pygbag]
+# Entry point of the app
+entrypoint = "typingRacer.py"
+
+# Ensure assets and score file are bundled
+assets = [
+    "assets",
+    "high_score.txt",
+]
+
+# Do not create a single archive; keep files for static hosting
+archive = false
+
+

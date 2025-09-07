@@ -1,0 +1,7 @@
+{
+  "buildCommand": "pip install --upgrade pip setuptools wheel && pip install pygbag && pygbag --build .",
+  "outputDirectory": "build/web",
+  "cleanUrls": true
+}
+
+
